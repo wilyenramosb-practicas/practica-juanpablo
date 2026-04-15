@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 10% 70% 20%;
+    height: 100vh;
+    background-color: whitesmoke;
+}
+
+header {
+    grid-row: 1/2;
+}
+section{
+    grid-row: 2/3;
+}
+footer{
+    grid-row: 3/4;
+}
+img{
+
+}
